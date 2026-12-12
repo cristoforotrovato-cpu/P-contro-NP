@@ -34,3 +34,43 @@ l'asimmetria grezza, non lo stato dell'arte. Scheda completa:
 Implementare una riduzione completa e verificabile tra problemi
 NP-completi (3-SAT → CLIQUE o 3-SAT → 3-COLOR), con verifica automatica
 che la traduzione preserva la risposta su istanze di prova.
+
+---
+
+## Voce 002 — 12/12/2026 · La mappa degli approcci
+
+**Nota di priorità, registrata onestamente.** La voce 002 era stata
+annunciata (voce 001) come "mappa delle riduzioni". Il Direttore ha
+riordinato le priorità: prima la ricognizione del terreno, poi gli
+esperimenti. Quindi: **002 = mappa degli approcci**; la mappa delle
+riduzioni slitta a **003**.
+
+**Mappa degli approcci: CONSEGNATA.** Scout ha mappato cinquant'anni
+di attacchi a P contro NP da fonti primarie e autorevoli (Clay
+Institute, arXiv, atti STOC/FOCS/CCC, survey Arora–Barak e Fortnow,
+sondaggio Gasarch). Otto famiglie, ciascuna con idea di fondo,
+risultati veri ottenuti, barriera che l'ha fermata e stato attuale:
+(1) diagonalizzazione e relativizzazione; (2) complessità dei
+circuiti — monotoni, AC0, metodo algoritmico di Williams; (3)
+complessità delle dimostrazioni; (4) teoria della complessità
+geometrica di Mulmuley–Sohoni; (5) complessità descrittiva e logica;
+(6) approcci algebrici e algebrizzazione; (7) meta-complessità,
+crittografia e range avoidance; (8) tentativi annunciati e falliti
+(Deolalikar 2010; Blum 2017). Il documento chiude con una tabella
+cronologica 1971 → 2025 e una sezione "Terreno libero" — lettura
+dichiarata, non censimento — con gli incroci meno esplorati, materia
+prima per Spark. Scheda completa: `mappa-approcci.md`.
+
+**Risultato recente più rilevante verificato.** La linea
+meta-complessità / range avoidance: Liu–Pass (FOCS 2020) —
+funzioni unidirezionali ⟺ K^t difficile in media; Chen–Hirahara–Ren
+e Li (2023–24) — S₂E richiede circuiti di dimensione quasi massima,
+via algoritmi per il range avoidance. È il fronte più attivo degli
+ultimi sei anni.
+
+**Prossimo passo dichiarato — 003: la mappa delle riduzioni**
+(ex 002): implementare una riduzione completa e verificabile tra
+problemi NP-completi (3-SAT → CLIQUE o 3-SAT → 3-COLOR), con verifica
+automatica che la traduzione preserva la risposta su istanze di
+prova. In parallelo, Spark riceve la sezione "Terreno libero" della
+mappa per generare percorsi alternativi.
